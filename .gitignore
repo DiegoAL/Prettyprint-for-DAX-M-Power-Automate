@@ -1,0 +1,9 @@
+# Arquivo de saida local
+daxcode_formatted.txt
+daxcode.txt
+file_formatted.txt
+dax_m_pp_gui.spec
+
+# Fodlers
+__pycache__/
+build/
